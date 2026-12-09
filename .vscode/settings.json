@@ -1,9 +1,0 @@
-{
-    "idf.adapterTargetName": "esp32",
-    "editor.formatOnType": true,
-    "idf.portWin": "COM3",
-    "idf.flashType": "UART",
-    "files.associations": {
-        "iostream": "cpp"
-    }
-}
